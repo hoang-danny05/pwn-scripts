@@ -2,7 +2,7 @@
 
 # copies from hacker's directory
 # change /challenge/cimg to the desired path
-ssh -i ../key hacker@dojo.pwn.college
+ssh -i ../.ssh/key hacker@dojo.pwn.college
 
 # if [ $# -eq 0 ]; then
 #   echo "got zero args"
