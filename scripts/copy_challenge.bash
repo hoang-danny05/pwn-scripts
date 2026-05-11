@@ -11,9 +11,9 @@ if [ $# -eq 0 ]; then
   scp -r -i ../.ssh/key hacker@dojo.pwn.college:/challenge ..
 elif [ $# -eq 1 ]; then
   echo "got one arg"
-  scp -i ../key hacker@dojo.pwn.college:/challenge/cimg ./$1
+  scp -i ../.ssh/key hacker@dojo.pwn.college:/challenge/cimg ./$1
 elif [ $# -eq 2 ]; then
-  scp -i ../key hacker@dojo.pwn.college:$1 ./$2
+  scp -i ../.ssh/key hacker@dojo.pwn.college:$1 ./$2
 else
   echo "invalid amount of arguments. ($#)"
 fi
