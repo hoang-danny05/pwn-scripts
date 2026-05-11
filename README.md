@@ -18,6 +18,17 @@ Made this in anticipation for Program Security: the class. (CSE466)
 
 more to come...
 
+## Using the scripts
+
+I designed the scripts to handle different amounts of arguments
+and to be run from the root directory
+
+example:
+```bash
+# push file to the server
+./scripts/push_to_server.bash file.py
+```
+
 ## Support or contribute?
 
 I would greatly appreciate if starred the repository OR if you posted any issues you found.
